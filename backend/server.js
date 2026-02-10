@@ -6,7 +6,10 @@ import userRoute from './routes/userRoutes.js'
 const app = express()
 const PORT = process.env.PORT || 3000
 
-app.use('api/v1/user',userRoute)
+//middleware
+app.use(express.json())
+
+app.use('/api/v1/user',userRoute)
 
 // http://localhost:8000/api/v1/user/register
 
